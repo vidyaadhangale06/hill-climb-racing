@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hill Climb Racing</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="info">
+    Distance :
+    <span id="distance">0</span> m
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div class="controls">
+
+    <button class="brake"
+      ontouchstart="keys.left=true"
+      ontouchend="keys.left=false"
+      onmousedown="keys.left=true"
+      onmouseup="keys.left=false">
+      BRAKE
+    </button>
+
+    <button class="gas"
+      ontouchstart="keys.right=true"
+      ontouchend="keys.right=false"
+      onmousedown="keys.right=true"
+      onmouseup="keys.right=false">
+      GAS
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
